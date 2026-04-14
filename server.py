@@ -749,7 +749,7 @@ async def _run(project_dir: str | None):
 
     @app.list_tools()
     async def list_tools():
-        return TOOLS
+        return TOOLS if cfg.project_id else []
 
     @app.call_tool()
     async def call_tool(name: str, arguments: dict):
