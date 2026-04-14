@@ -9,7 +9,7 @@ A local MCP server that exposes your TeamCity CI/CD pipeline to Claude Code in V
 ### 1. Install dependencies
 
 ```bash
-cd /Users/kobil/TCMCP
+cd $PROJECT_DIR
 python -m venv .venv
 source .venv/bin/activate
 pip install -e .
