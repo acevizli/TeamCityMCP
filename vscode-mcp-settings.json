@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "teamcity": {
+      "command": "python",
+      "args": [
+        "/Users/kobil/TCMCP/server.py",
+        "--project-dir",
+        "${workspaceFolder}"
+      ],
+      "env": {
+        "TC_ACCESS_TOKEN": "${env:TC_ACCESS_TOKEN}"
+      }
+    }
+  }
+}

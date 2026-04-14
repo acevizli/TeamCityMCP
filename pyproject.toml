@@ -1,0 +1,20 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "tc-mcp"
+version = "0.1.0"
+description = "TeamCity MCP server for Claude Code"
+requires-python = ">=3.10"
+dependencies = [
+    "mcp>=1.0.0",
+    "requests>=2.31.0",
+    "python-dotenv>=1.0.0",
+]
+
+[project.scripts]
+tc-mcp = "server:main"
+
+[tool.hatch.build.targets.wheel]
+include = ["server.py", "tc_client.py", "tc_config.py"]
