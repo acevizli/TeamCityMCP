@@ -3,7 +3,7 @@ Per-project TeamCity configuration loader.
 
 Each project keeps a .tc-config.json at its root:
 {
-  "tc_url": "https://teamcity.dev.kobil.com",
+  "tc_url": "https://teamcity.dev.example.com",
   "project_id": "MyProject_SubProject",
   "default_branch": "main"
 }
@@ -46,7 +46,7 @@ class TCConfig:
 
     @property
     def tc_url(self) -> str:
-        return self._config.get("tc_url", os.environ.get("TC_URL", "https://teamcity.dev.kobil.com")).rstrip("/")
+        return self._config.get("tc_url").rstrip("/")
 
     @property
     def project_id(self) -> Optional[str]:

@@ -3,7 +3,7 @@
     "teamcity": {
       "command": "python",
       "args": [
-        "/Users/kobil/TCMCP/server.py",
+        "$PROJECT_DIR/server.py",
         "--project-dir",
         "${workspaceFolder}"
       ],

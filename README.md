@@ -28,21 +28,21 @@ export TC_ACCESS_TOKEN="your-teamcity-bearer-token"
 Copy the template into your project root:
 
 ```bash
-cp /Users/kobil/TCMCP/.tc-config.json.template /path/to/your-project/.tc-config.json
+cp $PROJECT_DIR/.tc-config.json.template /path/to/your-project/.tc-config.json
 ```
 
 Edit it:
 
 ```json
 {
-  "tc_url": "https://teamcity.dev.kobil.com",
+  "tc_url": "https://teamcity.dev.example.com",
   "project_id": "MyTeam_MyProject",
   "default_branch": "main"
 }
 ```
 
 The `project_id` is the TeamCity project ID — visible in the TC URL:  
-`https://teamcity.dev.kobil.com/project/MyTeam_MyProject`
+`https://teamcity.dev.example.com/project/MyTeam_MyProject`
 
 ### 4. Register the MCP server in VS Code
 
@@ -52,9 +52,9 @@ Add to your VS Code `settings.json` (or `.vscode/mcp.json`):
 {
   "mcpServers": {
     "teamcity": {
-      "command": "/Users/kobil/TCMCP/.venv/bin/python",
+      "command": "$PROJECT_DIR/.venv/bin/python",
       "args": [
-        "/Users/kobil/TCMCP/server.py",
+        "$PROJECT_DIR/server.py",
         "--project-dir",
         "${workspaceFolder}"
       ],

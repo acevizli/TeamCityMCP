@@ -1,5 +1,5 @@
 {
-  "tc_url": "https://teamcity.dev.kobil.com",
+  "tc_url": "https://teamcity.dev.example.com",
   "project_id": "YourProject_SubProject",
   "default_branch": "main"
 }
